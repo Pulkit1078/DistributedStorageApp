@@ -1,13 +1,13 @@
-package com.storage.distributedstorageapp;
+package com.dissys.distributedsys;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class DistributedStorageAppApplication {
+public class DistributedSysApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(DistributedStorageAppApplication.class, args);
+        SpringApplication.run(DistributedSysApplication.class, args);
     }
 
 }

@@ -1,10 +1,10 @@
-package com.storage.distributedstorageapp;
+package com.dissys.distributedsys;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class DistributedStorageAppApplicationTests {
+class DistributedSysApplicationTests {
 
     @Test
     void contextLoads() {
