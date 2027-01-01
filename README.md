@@ -254,18 +254,7 @@ Passwords are validated and stored as BCrypt hashes. Registration fields are val
 ## Future Scope
 
 - Login and Spring Security authentication
-- JWT or session-based authentication
-- Role-based authorization
-- Verification that only an authenticated owner can read or modify a file
-- Replacement of caller-provided `ownerId` values with authenticated identity
 - File sharing and viewer/editor permissions
 - Folder and directory support
 - File versions
-- Automated API and integration tests
-- Database migrations instead of automatic schema updates
-- Docker and Docker Compose
-- MinIO or another S3-compatible object store
-- Redis for caching or distributed coordination
-- Swagger/OpenAPI documentation
-- Multi-instance deployment
-- Shared object storage and distributed consistency controls
+- Docker and Docker Compose (Containerization)
